@@ -7,6 +7,7 @@ Most of the work in this repo is hand-coded for learning and understanding the c
 ## Current contents
 
 - `IMdB review/IMdB_sentiment.ipynb` - IMDb review sentiment analysis notebook
+- `Fashion MNIST/FMNIST_classifier.ipynb` - Fashion MNIST image classification notebook
 
 ## Goal
 
@@ -19,5 +20,4 @@ This repository is a place to:
 ## Notes
 
 - More ML/DL algorithms and notebooks will be added over time.
-- The current project focuses on IMDb sentiment analysis.
-
+- Current projects include IMDb sentiment analysis and Fashion MNIST classification.
